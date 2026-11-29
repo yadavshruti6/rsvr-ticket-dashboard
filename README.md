@@ -1,4 +1,5 @@
 # Support Ticket Dashboard
+**Live demo:** https://yadavshruti6.github.io/rsvr-ticket-dashboard/
 
 A small support ticket dashboard built with **React + Vite** for the RSVR
 Technologies ReactJS Development Internship take-home task.
